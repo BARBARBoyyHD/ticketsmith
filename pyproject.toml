@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticketsmith"
+version = "0.1.0"
+description = "Quick Jira ticket creator — CLI for creating, listing, and transitioning Jira issues"
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["jira", "trello", "taiga", "ticket", "cli", "project-management"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "jira>=3.8",
+]
+
+[project.optional-dependencies]
+trello = ["py-trello>=0.9"]
+all = ["ticketsmith[trello]"]
+
+[project.urls]
+Homepage = "https://github.com/BARBARBoyyHD/ticketsmith"
+Repository = "https://github.com/BARBARBoyyHD/ticketsmith"
+Documentation = "https://github.com/BARBARBoyyHD/ticketsmith#readme"
+
+[project.scripts]
+ticketsmith = "ticketsmith.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

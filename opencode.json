@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["AGENTS.md"],
+  "command": {
+    "ticketsmith": {
+      "description": "Create, list, or transition tickets via ticketsmith. Usage: /ticketsmith <action> <description>",
+      "template": "ticketsmith: $ARGUMENTS"
+    }
+  }
+}
